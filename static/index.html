@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>射击训练场管理系统</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<nav id="sidebar">
+  <div class="nav-brand">
+    <div class="brand-icon">&#9678;</div>
+    <div class="brand-text">射击训练场<br><span class="brand-sub">管理系统</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#/" class="nav-link active" data-page="dashboard">
+      <span class="nav-icon">&#9632;</span>管理面板</a></li>
+    <li><a href="#/students" class="nav-link" data-page="students">
+      <span class="nav-icon">&#9823;</span>学员档案</a></li>
+    <li><a href="#/sessions" class="nav-link" data-page="sessions">
+      <span class="nav-icon">&#8982;</span>训练记录</a></li>
+    <li><a href="#/ammo" class="nav-link" data-page="ammo">
+      <span class="nav-icon">&#9670;</span>弹药库存</a></li>
+    <li><a href="#/trend" class="nav-link" data-page="trend">
+      <span class="nav-icon">&#8593;</span>成绩趋势</a></li>
+  </ul>
+</nav>
+
+<main id="content"></main>
+
+<div id="modal-overlay" class="modal-overlay hidden">
+  <div class="modal" id="modal">
+    <div class="modal-header">
+      <h3 id="modal-title"></h3>
+      <button class="modal-close" onclick="closeModal()">&times;</button>
+    </div>
+    <div class="modal-body" id="modal-body"></div>
+  </div>
+</div>
+
+<script src="/app.js"></script>
+</body>
+</html>
